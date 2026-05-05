@@ -1,0 +1,147 @@
+.navbar-collapse{
+    flex-grow: 0;
+}
+.container {
+    padding: 0;
+}
+
+.w-10{
+    width: 10%;
+}
+.w-15{
+    width: 15%;
+}
+.text-bg-baby-blue{
+    background-color: #DBEAFE;
+}
+.text-bg-baby-green{
+    background-color: #DBFCE7;
+}
+.custom-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    background-color:#FF6900; /* لون الدايرة */
+    color: #fff;            /* لون الرقم */
+    border-radius: 50%;     /* عشان يبقى دايرة */
+    font-size: 12px;
+    font-weight: bold;
+}
+.fa-ul {
+    list-style-type: none;
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+}
+.custom-number-squar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color:#FF6900; /* لون الدايرة */
+    color: #fff;            /* لون الرقم */
+    border-radius: 20%;     /* عشان يبقى دايرة */
+    font-size: 16px;
+    font-weight: bold;
+}
+.top-5{
+    top:5%
+}
+.top-10{
+    top:10%
+}
+.start-5{
+    left: 5%;
+}
+.bottom-10{
+    bottom: 10%;
+}
+/* الشكل الأساسي للأيقونة */
+.nav-icon {
+    cursor: pointer;          /* عشان يظهر شكل اليد عند الوقوف عليها */
+      /* عشان اللون يتغير بنعومة */
+    color: #000;              /* اللون الافتراضي (أسود مثلاً) */
+}
+
+/* التأثير لما تعدي بالماوس */
+.nav-icon:hover {
+    color: #FC3B2D !important; /* نفس درجة لون خلفية اللوجو */
+}
+
+    /* تغيير لون التابس النشطة للبرتقالي */
+    .nav-tabs .nav-link.active {
+        color: #FC3B2D !important;
+        border-bottom: 3px solid #FC3B2D !important;
+        font-weight: bold;
+        background-color: transparent !important;
+    }
+    
+    .nav-tabs .nav-link {
+        color: #6c757d;
+        border: none;
+        transition: 0.3s;
+    }
+
+    .nav-tabs .nav-link:hover {
+        color: #FC3B2D;
+    }
+
+    /* تحسين شكل السكرول بار */
+    .custom-scroll::-webkit-scrollbar {
+        width: 5px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+        background: #eee;
+        border-radius: 10px;
+    }
+
+    /* تنسيق الأرقام المخصصة */
+    .custom-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        background-color: #FC3B2D;
+        color: #fff;
+        border-radius: 50%;
+        font-size: 12px;
+        font-weight: bold;
+    }
+    .bg-main-color{
+        background-color: #FEFBE9;
+    }
+   
+.custom-btn {
+    /* التصميم الأساسي */
+    padding: 12px 30px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    outline: none;
+    margin: auto;
+    
+    /* تدرج الألوان: من الشمال (أزرق) لليمين (بنفسجي) */
+    /* جعلنا الخلفية أكبر مرتين (200%) لنتمكن من تحريكها */
+    background: linear-gradient(to right, #F44600 50%, #E70008 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    
+    /* الانتقال الناعم للسكيل والخلفية */
+    transition: all 0.4s ease;
+}
+
+.custom-btn:hover {
+    /* 1. تكبير بسيط (Scale) بنسبة 5% */
+    transform: scale(1.05);
+    
+    /* 2. تغيير اللون ليصبح لون واحد (سحب التدرج) */
+    background-position: left bottom;
+    
+    /* 3. إضافة ظل بسيط لزيادة التأثير */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
